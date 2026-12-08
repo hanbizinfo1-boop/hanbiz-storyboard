@@ -1,0 +1,3 @@
+pillow>=10.0
+pyyaml>=6.0
+# 선택 — 얼굴 가림 점검 · 자막을 턱 아래로:  pip install opencv-python
